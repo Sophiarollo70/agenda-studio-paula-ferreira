@@ -1,0 +1,4 @@
+dist/
+.env*
+debug.log
+local-bookings.sqlite*

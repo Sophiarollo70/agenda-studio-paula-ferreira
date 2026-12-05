@@ -1,0 +1,11 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {"idx":0,"version":"6","when":1796158800000,"tag":"0000_bookings","breakpoints":true},
+    {"idx":1,"version":"6","when":1796158800001,"tag":"0001_paula_bookings","breakpoints":true},
+    {"idx":2,"version":"6","when":1796158800002,"tag":"0002_booking_notices","breakpoints":true},
+    {"idx":3,"version":"6","when":1796158800003,"tag":"0003_monthly_notices","breakpoints":true},
+    {"idx":4,"version":"6","when":1796158800004,"tag":"0004_booking_phones","breakpoints":true}
+  ]
+}
